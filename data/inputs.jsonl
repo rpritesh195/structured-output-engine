@@ -1,0 +1,6 @@
+{"schema": "person", "text": "Jane Doe is 34, reachable at jane@example.com, works as an engineer and a mentor, based in Berlin, Germany."}
+{"schema": "person", "text": "Tom Smith, twenty-five years old, tsmith@test.org, roles: developer."}
+{"schema": "person", "text": "Alice (alice@test.com) is 40. She is a manager."}
+{"schema": "invoice", "text": "Invoice INV-001 for 150.00 USD. Includes 2 widgets at 50 each, and 1 gadget at 50."}
+{"schema": "invoice", "text": "Bill for INV-882: 45 EUR total. 3 items of sku A12 at 15 EUR."}
+{"schema": "invoice", "text": "Here is INV-XYZ for 100 INR. 1 item X for 100."}
